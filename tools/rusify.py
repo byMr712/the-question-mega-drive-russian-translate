@@ -140,7 +140,7 @@ def main():
             shutil.copytree(source, target)
         elif name.endswith('.choice'):
             with open(source, encoding='utf-8') as handle:
-                text = handle.read()
+                text = handle.read().replace('\r\n', '\n').replace('\r', '\n')
             with open(target, 'w', encoding='ascii', newline='\n') as handle:
                 handle.write(convert_script(text, name))
             scripts += 1

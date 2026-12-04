@@ -1,0 +1,10 @@
+* text=auto
+*.choice text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.hex text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.wav binary
+*.gen binary
