@@ -2,74 +2,74 @@
 * image "sylvie green smile.png", at(14, 2), foreground
 * sound "laughter.wav", adpcm
 
-Hi there! How was class?
+Привет! Как прошло занятие?
 * flush
 
-Good...
+Хорошо...
 * flush
 
-I can't bring myself to admit that it all went in one ear and out the other.
+Не могу заставить себя признаться, что всё пролетело мимо ушей.
 * flush
 
-Are you going home now? Wanna walk back with me?
+Ты сейчас домой? Пойдём вместе?
 * flush
 
-Sure!
+Конечно!
 * flush
 
 * clear
-* background "bg meadow.jpg"
+* background "bg meadow.png"
 
-After a short while, we reach the meadows just outside the neighborhood where we both live.
+Вскоре мы доходим до лугов на окраине района, где мы оба живём.
 * flush
 
-It's a scenic view I've grown used to. Autumn is especially beautiful here.
+Этот пейзаж мне привычен. Особенно красиво здесь осенью.
 * flush
 
-When we were children, we played in these meadows a lot, so they're full of memories.
+В детстве мы часто играли на этих лугах, поэтому с ними связано столько воспоминаний.
 * flush
 
-Hey... Umm...
+Слушай... Эм...
 * flush
 
 * clear foreground
 * image "sylvie green smile.png", at(14, 2), foreground
 * sound "laughter.wav", adpcm
 
-She turns to me and smiles. She looks so welcoming that I feel my nervousness melt away.
+Она поворачивается ко мне и улыбается. Её вид такой добрый, что моё волнение тает.
 * flush
 
-I'll ask her...!
+Я спрошу её...!
 * flush
 
-Ummm... Will you...
+Эм... Ты...
 * flush
 
-Will you be my artist for a visual novel?
+Ты станешь художником для моей визуальной новеллы?
 * flush
 
 * clear foreground
 * image "sylvie green surprised.png", at(14, 2), foreground
 * sound "what.wav", adpcm
 
-Silence.
+Тишина.
 * flush
 
-She looks so shocked that I begin to fear the worst. But then...
+Она выглядит такой удивлённой, что я начинаю бояться худшего. Но потом...
 * flush
 
 * clear foreground
 * image "sylvie green smile.png", at(14, 2), foreground
 * sound "oh is this the kinda thing you're into.wav", adpcm
 
-Sure, but what's a 'visual novel?'
+Конечно, но что такое визуальная новелла?
 * flush
 
 * choice
-	# It's a videogame.
+	# Это видеоигра.
 		* goto_scene game
 
-	# It's an interactive book.
+	# Это интерактивная книга.
 		* goto_scene book
 
 * goto_scene startup

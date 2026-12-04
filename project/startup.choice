@@ -1,51 +1,51 @@
-* title "The Question - v0.0.4"
+* title "The Question [RUS]"
 * author "Haroldo O. Pinheiro"
 
 * music "illurock.wav", adpcm
 
-* font "damieng.com - Hourglass font.png"
+* font "rusfont.png"
 * cursor "Cursor sprite.png", 1, 1, 3
 
 * create book, True
 
 * clear
-* background "bg lecturehall.jpg"
+* background "bg lecturehall.png"
 
-It's only when I hear the sounds of shuffling feet and supplies being put away that I realize that the lecture's over.
+Только когда я слышу шарканье ног и стук убираемых вещей, до меня доходит, что лекция закончилась.
 * flush
 
-Professor Eileen's lectures are usually interesting, but today I just couldn't concentrate on it.
+Лекции профессора Айлин обычно интересные, но сегодня я совсем не мог сосредоточиться.
 * flush
 
-I've had a lot of other thoughts on my mind...thoughts that culminate in a question.
+В голове у меня было много других мыслей... мысли, которые сводятся к одному вопросу.
 * flush
 
-It's a question that I've been meaning to ask a certain someone.
+Это вопрос, который я давно хочу задать одному человеку.
 * flush
 
-* background "bg uni.jpg"
+* background "bg uni.png"
 
-When we come out of the university, I spot her right away.
+Когда мы выходим из университета, я сразу её замечаю.
 * flush
 
 * clear foreground
 * image "sylvie green normal.png", at(14, 2), foreground
 * sound "hello.wav", adpcm
 
-I've known Sylvie since we were kids. She's got a big heart and she's always been a good friend to me.
+Я знаю Сильви с самого детства. У неё большое сердце, и она всегда была мне хорошим другом.
 * flush
 
-But recently... I've felt that I want something more.
+Но в последнее время... я чувствую, что хочу большего.
 * flush
 
-More than just talking, more than just walking home together when our classes end.
+Больше, чем просто разговоры и совместная дорога домой после занятий.
 * flush
 
-As soon as she catches my eye, I decide...
+Как только наши взгляды встречаются, я решаю...
 *flush
 
 * choice
-	# To ask her right away.
+	# Спросить её прямо сейчас.
 		* goto_scene rightaway
-	# To ask her later.
+	# Спросить её позже.
 		* goto_scene later

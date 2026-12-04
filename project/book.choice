@@ -1,33 +1,33 @@
-It's like an interactive book that you can read on a computer or a console.
+Это как интерактивная книга, которую можно читать на компьютере или консоли.
 * flush
 
 * clear foreground
 * image "sylvie green surprised.png", at(14, 2), foreground
 * sound "what.wav", adpcm
 
-Interactive?
+Интерактивная?
 * flush
 
-You can make choices that lead to different events and endings in the story.
+Ты можешь делать выбор, который ведёт к разным событиям и концовкам в истории.
 *flush
 
-So where does the 'visual' part come in?
+И при чём здесь слово визуальная?
 * flush
 
-Visual novels have pictures and even music, sound effects, and sometimes voice acting to go along with the text.
+В визуальных новеллах есть картинки, музыка, звуки, а иногда и озвучка, которые дополняют текст.
 * flush
 
 * clear foreground
 * image "sylvie green smile.png", at(14, 2), foreground
 * sound "laughter.wav", adpcm
 
-I see! That certainly sounds like fun. I actually used to make webcomics way back when, so I've got lots of story ideas.
+Понятно! Звучит весело. Раньше я рисовала веб-комиксы, так что у меня полно идей для историй.
 * flush
 
-That's great! So...would you be interested in working with me as an artist?
+Здорово! Так... ты хотела бы работать со мной художником?
 * flush
 
-I'd love to!
+С радостью!
 * flush
 
 * goto_scene marry

@@ -1,19 +1,19 @@
-I can't get up the nerve to ask right now. With a gulp, I decide to ask her later.
+Я не могу набраться смелости, чтобы спросить сейчас. Сглотнув, я решаю спросить её позже.
 * flush
 
-* background "bg black.jpg"
+* background "bg black.png"
 * clear
 
-But I'm an indecisive person.
+Но я нерешительный человек.
 * flush
 
-I couldn't ask her that day and I end up never being able to ask her.
+В тот день я так и не спросил её, и в итоге так и не смог.
 * flush
 
-I guess I'll never know the answer to my question now...
+Наверное, теперь я никогда не узнаю ответа на свой вопрос...
 *flush
 
-Bad Ending
+Плохая концовка
 *flush
 
 * goto_scene startup

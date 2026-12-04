@@ -1,3 +1,6 @@
 /out
 /res
 /src
+/build
+__pycache__/
+*.pyc
